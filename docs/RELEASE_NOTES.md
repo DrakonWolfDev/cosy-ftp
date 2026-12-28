@@ -1,3 +1,8 @@
+# 0.5.1 beta - security updates
+
+- Keep the running Linux app connected to D-Bus when a message contains an unfamiliar header field.
+- Update Rust dependencies and patch Vite and semver in the development tools.
+
 # 0.5.0 beta - transfer queue and file selection
 
 - Show approximate time remaining for active transfers once size and progress are available.
